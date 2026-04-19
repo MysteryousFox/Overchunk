@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overchunk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Overchunk</h1>
+    <button class="btn-settings" id="btn-settings" title="Settings" onclick="openSettings()">
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+        <path d="M10 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16.2 12.5a1.4 1.4 0 0 0 .28 1.54l.05.05a1.7 1.7 0 0 1-2.4 2.4l-.05-.05a1.4 1.4 0 0 0-1.54-.28 1.4 1.4 0 0 0-.85 1.28v.06a1.7 1.7 0 0 1-3.38 0v-.07A1.4 1.4 0 0 0 7.4 16.2a1.4 1.4 0 0 0-1.54.28l-.05.05a1.7 1.7 0 0 1-2.4-2.4l.05-.05A1.4 1.4 0 0 0 3.74 12.6a1.4 1.4 0 0 0-1.28-.85H2.4a1.7 1.7 0 0 1 0-3.38h.07A1.4 1.4 0 0 0 3.8 7.4a1.4 1.4 0 0 0-.28-1.54l-.05-.05a1.7 1.7 0 0 1 2.4-2.4l.05.05A1.4 1.4 0 0 0 7.46 3.74a1.4 1.4 0 0 0 .85-1.28V2.4a1.7 1.7 0 0 1 3.38 0v.07a1.4 1.4 0 0 0 .85 1.28 1.4 1.4 0 0 0 1.54-.28l.05-.05a1.7 1.7 0 0 1 2.4 2.4l-.05.05A1.4 1.4 0 0 0 16.26 7.46a1.4 1.4 0 0 0 1.28.85h.06a1.7 1.7 0 0 1 0 3.38h-.07a1.4 1.4 0 0 0-1.28.85Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <div id="settings-overlay" class="overlay hidden" onclick="closeSettings(event)">
+    <div class="modal" id="settings-modal">
+      <div class="modal-header">
+        <span id="t-settings-title">Settings</span>
+        <button class="btn-close" onclick="closeSettings()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="setting-row">
+          <span id="t-language">Language</span>
+          <div class="lang-toggle">
+            <button id="lang-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+            <button id="lang-ru" class="lang-btn" onclick="setLang('ru')">RU</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="card" id="controls">
+
+      <div class="field">
+        <label id="t-version">Version</label>
+        <div class="listbox" id="version-list"></div>
+      </div>
+
+      <div class="field">
+        <label id="t-biome">Biome at spawn</label>
+        <div class="listbox" id="biome-list"></div>
+      </div>
+
+      <div class="field">
+        <label>
+          <span id="t-checks">Checks</span>
+          <span class="hint" id="count-hint">5 000</span>
+        </label>
+        <input type="range" id="count-input" min="1000" max="100000" step="1000" value="5000">
+      </div>
+
+      <div class="btn-row">
+        <button id="scan-btn" class="btn-primary" onclick="startScan()">
+          <span id="t-scan-btn">Run search</span>
+        </button>
+        <button id="stop-btn" class="btn-stop hidden" onclick="stopScan()">
+          <span id="t-stop-btn">Stop</span>
+        </button>
+      </div>
+
+    </section>
+
+    <section class="card hidden" id="progress-section">
+      <div class="progress-header">
+        <span id="t-scanning">Scanning...</span>
+        <span id="progress-label">0 / 0</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <div class="progress-stats" id="progress-found-label"></div>
+    </section>
+
+    <section class="card hidden" id="results-card">
+      <div class="results-header">
+        <h2 id="t-results">Results</h2>
+        <span id="results-meta"></span>
+      </div>
+      <div id="results-empty" class="empty-state hidden"></div>
+      <div class="results-scroll hidden" id="results-scroll">
+        <table id="results-table">
+          <thead><tr>
+            <th>#</th>
+            <th id="t-th-seed">Seed</th>
+            <th></th>
+          </tr></thead>
+          <tbody id="results-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+<script>
+// ── Данные ────────────────────────────────────────────────────────────────────
+const VERSIONS = [
+  { id: 12, label: '1.12.2' }, { id: 13, label: '1.13.2' },
+  { id: 14, label: '1.14.4' }, { id: 15, label: '1.15.2' },
+  { id: 16, label: '1.16.1' }, { id: 17, label: '1.16.5' },
+  { id: 18, label: '1.17.1' }, { id: 19, label: '1.18.1' },
+  { id: 19, label: '1.18.2' }, { id: 20, label: '1.19.2' },
+  { id: 21, label: '1.19.4' }, { id: 22, label: '1.20.1' },
+  { id: 22, label: '1.20.4' }, { id: 22, label: '1.20.6' },
+  { id: 23, label: '1.21.1' }, { id: 24, label: '1.21.3' },
+  { id: 25, label: '1.21.4' }, { id: 25, label: '1.21.5' },
+  { id: 25, label: '1.21.8' }, { id: 25, label: '1.21.11' },
+];
+
+const BIOMES = [
+  { id:   0, en: 'Ocean',                   ru: 'Океан' },
+  { id:   1, en: 'Plains',                  ru: 'Равнина' },
+  { id:   2, en: 'Desert',                  ru: 'Пустыня' },
+  { id:   4, en: 'Forest',                  ru: 'Лес' },
+  { id:   5, en: 'Taiga',                   ru: 'Тайга' },
+  { id:   6, en: 'Swamp',                   ru: 'Болото' },
+  { id:  10, en: 'Frozen Ocean',            ru: 'Ледяной океан' },
+  { id:  12, en: 'Snowy Plains',            ru: 'Снежная равнина' },
+  { id:  14, en: 'Mushroom Fields',         ru: 'Грибные поля' },
+  { id:  16, en: 'Beach',                   ru: 'Пляж' },
+  { id:  21, en: 'Jungle',                  ru: 'Джунгли' },
+  { id:  27, en: 'Birch Forest',            ru: 'Берёзовый лес' },
+  { id:  29, en: 'Dark Forest',             ru: 'Тёмный лес' },
+  { id:  35, en: 'Savanna',                 ru: 'Саванна' },
+  { id:  37, en: 'Badlands',               ru: 'Бэдлендс' },
+  { id: 174, en: 'Old Growth Birch Forest', ru: 'Старый берёзовый лес' },
+  { id: 177, en: 'Windswept Hills',         ru: 'Ветреные холмы' },
+  { id: 178, en: 'Grove',                   ru: 'Роща' },
+  { id: 179, en: 'Snowy Slopes',            ru: 'Снежные склоны' },
+  { id: 182, en: 'Jagged Peaks',            ru: 'Зазубренные пики' },
+  { id: 183, en: 'Frozen Peaks',            ru: 'Ледяные пики' },
+  { id: 184, en: 'Stony Peaks',             ru: 'Каменные пики' },
+  { id: 185, en: 'Cherry Grove',            ru: 'Вишнёвая роща' },
+  { id: 186, en: 'Meadow',                  ru: 'Луг' },
+];
+
+// ── i18n ──────────────────────────────────────────────────────────────────────
+const T = {
+  en: {
+    'settings-title': 'Settings', 'language': 'Language',
+    'version': 'Version', 'biome': 'Biome at spawn',
+    'checks': 'Checks', 'scan-btn': 'Run search', 'stop-btn': 'Stop',
+    'scanning': 'Scanning...', 'results': 'Results', 'th-seed': 'Seed',
+    'copy': 'Copy', 'copied': 'Copied!',
+    'no-results': 'No seeds found. Try increasing the number of checks.',
+    'checked': 'Checked', 'found': 'Found',
+    'found-live': n => `Found: ${n}`,
+    'meta': (v, c, f, ms) => `Java ${v} · Checked: ${c.toLocaleString()} · Found: ${f} · ${ms}ms`,
+    'biome-label': b => b.en,
+    'settings-tip': 'Settings',
+  },
+  ru: {
+    'settings-title': 'Настройки', 'language': 'Язык',
+    'version': 'Версия', 'biome': 'Биом у спавна',
+    'checks': 'Проверок', 'scan-btn': 'Запустить поиск', 'stop-btn': 'Стоп',
+    'scanning': 'Сканирование...', 'results': 'Результаты', 'th-seed': 'Сид',
+    'copy': 'Копировать', 'copied': 'Скопировано!',
+    'no-results': 'Ни одного сида не найдено. Попробуй увеличить количество проверок.',
+    'checked': 'Проверено', 'found': 'Найдено',
+    'found-live': n => `Найдено: ${n}`,
+    'meta': (v, c, f, ms) => `Java ${v} · Проверено: ${c.toLocaleString()} · Найдено: ${f} · ${ms}ms`,
+    'biome-label': b => b.ru,
+    'settings-tip': 'Настройки',
+  }
+};
+
+let lang = localStorage.getItem('oc_lang') || 'en';
+let selectedVersionId = 25;
+let selectedBiomeId   = 27;
+let foundCount = 0;
+let rowIndex   = 0;
+let lastMeta   = null;
+let scanActive = false;
+
+function t(key) {
+  const v = T[lang][key];
+  return typeof v === 'function' ? v : (v || key);
+}
+
+// ── Листбокс ──────────────────────────────────────────────────────────────────
+function buildListbox(containerId, items, selectedValue, onSelect) {
+  const box = document.getElementById(containerId);
+  box.innerHTML = '';
+
+  items.forEach(item => {
+    const row = document.createElement('div');
+    row.className = 'lb-row';
+    row.dataset.value = item.value;
+    row.textContent = item.label;
+    if (String(item.value) === String(selectedValue)) {
+      row.classList.add('lb-selected');
+    }
+    row.addEventListener('click', () => {
+      box.querySelectorAll('.lb-row').forEach(r => r.classList.remove('lb-selected'));
+      row.classList.add('lb-selected');
+      onSelect(item.value);
+      // Не скроллим — пользователь сам выбрал
+    });
+    box.appendChild(row);
+  });
+
+  // Скроллим к выбранному при построении
+  requestAnimationFrame(() => {
+    const sel = box.querySelector('.lb-selected');
+    if (sel) sel.scrollIntoView({ block: 'nearest' });
+  });
+}
+
+function renderVersions() {
+  const items = [...VERSIONS].reverse().map(v => ({ value: v.id, label: v.label }));
+  buildListbox('version-list', items, selectedVersionId, val => {
+    selectedVersionId = parseInt(val);
+  });
+}
+
+function renderBiomes() {
+  const items = BIOMES.map(b => ({ value: b.id, label: t('biome-label')(b) }));
+  buildListbox('biome-list', items, selectedBiomeId, val => {
+    selectedBiomeId = parseInt(val);
+  });
+}
+
+// ── Язык ──────────────────────────────────────────────────────────────────────
+function applyLang() {
+  document.documentElement.lang = lang;
+  [
+    'settings-title','language','version','biome','checks',
+    'scan-btn','stop-btn','scanning','results','th-seed'
+  ].forEach(k => {
+    const el = document.getElementById('t-' + k);
+    if (el) el.textContent = t(k);
+  });
+  document.getElementById('btn-settings').title = t('settings-tip');
+  document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+  document.getElementById('lang-ru').classList.toggle('active', lang === 'ru');
+
+  // Перестраиваем биомы с новым языком
+  renderBiomes();
+
+  // Кнопки Copy в результатах
+  document.querySelectorAll('.btn-copy:not(.copied)').forEach(b => b.textContent = t('copy'));
+
+  // Meta строка
+  if (lastMeta) {
+    document.getElementById('results-meta').textContent =
+      t('meta')(lastMeta.v, lastMeta.c, lastMeta.f, lastMeta.ms);
+  }
+
+  // Пустое состояние
+  const empty = document.getElementById('results-empty');
+  if (!empty.classList.contains('hidden')) empty.textContent = t('no-results');
+
+  // Прогресс
+  const fl = document.getElementById('progress-found-label');
+  if (fl.textContent) fl.textContent = t('found-live')(foundCount);
+}
+
+function setLang(l) {
+  lang = l;
+  localStorage.setItem('oc_lang', l);
+  applyLang();
+}
+
+// ── Settings ──────────────────────────────────────────────────────────────────
+function openSettings() {
+  document.getElementById('settings-overlay').classList.remove('hidden');
+  requestAnimationFrame(() => {
+    document.getElementById('settings-overlay').classList.add('visible');
+    document.getElementById('settings-modal').classList.add('visible');
+  });
+}
+function closeSettings(e) {
+  if (e && e.target !== document.getElementById('settings-overlay')) return;
+  document.getElementById('settings-overlay').classList.remove('visible');
+  document.getElementById('settings-modal').classList.remove('visible');
+  setTimeout(() => document.getElementById('settings-overlay').classList.add('hidden'), 220);
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeSettings({ target: document.getElementById('settings-overlay') });
+});
+
+// ── Слайдер ───────────────────────────────────────────────────────────────────
+document.getElementById('count-input').addEventListener('input', e => {
+  document.getElementById('count-hint').textContent = parseInt(e.target.value).toLocaleString();
+});
+
+// ── Scan ──────────────────────────────────────────────────────────────────────
+async function startScan() {
+  const biomeId   = selectedBiomeId;
+  const mcVersion = selectedVersionId;
+  const count     = parseInt(document.getElementById('count-input').value);
+
+  foundCount = 0;
+  rowIndex   = 0;
+  lastMeta   = null;
+  scanActive = true;
+  document.getElementById('results-body').innerHTML = '';
+  hide('results-card');
+
+  document.getElementById('scan-btn').disabled = true;
+  show('stop-btn');
+  show('progress-section');
+  document.getElementById('progress-bar').style.width = '0%';
+  document.getElementById('progress-label').textContent = `0 / ${count.toLocaleString()}`;
+  document.getElementById('progress-found-label').textContent = t('found-live')(0);
+
+  try {
+    const { invoke, Channel } = window.__TAURI__.core;
+    const channel = new Channel();
+
+    channel.onmessage = msg => {
+      if (!scanActive) return;
+
+      if (msg.type === 'found') {
+        foundCount++;
+        addResultRow(msg.seed);
+        document.getElementById('progress-found-label').textContent = t('found-live')(foundCount);
+        if (foundCount === 1) {
+          hide('results-empty');
+          show('results-scroll');
+          show('results-card');
+        }
+      }
+      if (msg.type === 'progress') {
+        const pct = Math.round((msg.checked / msg.total) * 100);
+        document.getElementById('progress-bar').style.width = pct + '%';
+        document.getElementById('progress-label').textContent =
+          `${msg.checked.toLocaleString()} / ${msg.total.toLocaleString()}`;
+      }
+      if (msg.type === 'done') {
+        scanActive = false;
+        onDone(msg);
+      }
+    };
+
+    await invoke('scan_seeds', { biomeId, mcVersion, count, onEvent: channel });
+  } catch (err) {
+    console.error('invoke error:', err);
+    alert('Error: ' + JSON.stringify(err));
+    scanActive = false;
+    document.getElementById('scan-btn').disabled = false;
+    hide('stop-btn');
+    hide('progress-section');
+  }
+}
+
+function stopScan() {
+  scanActive = false;
+  document.getElementById('scan-btn').disabled = false;
+  hide('stop-btn');
+  hide('progress-section');
+}
+
+function onDone({ checked, time_ms }) {
+  document.getElementById('scan-btn').disabled = false;
+  hide('stop-btn');
+  hide('progress-section');
+
+  const vLabel = document.querySelector('#version-list .lb-selected')?.textContent || '';
+  lastMeta = { v: vLabel, c: checked, f: foundCount, ms: time_ms };
+  document.getElementById('results-meta').textContent = t('meta')(vLabel, checked, foundCount, time_ms);
+
+  show('results-card');
+  if (foundCount === 0) {
+    document.getElementById('results-empty').textContent = t('no-results');
+    show('results-empty');
+    hide('results-scroll');
+  }
+}
+
+function addResultRow(seed) {
+  rowIndex++;
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td class="col-num">${rowIndex}</td>
+    <td class="col-seed"><code>${seed}</code></td>
+    <td class="col-action">
+      <button class="btn-copy" onclick="copySeed('${seed}',this)">${t('copy')}</button>
+    </td>`;
+  document.getElementById('results-body').appendChild(tr);
+}
+
+function show(id) { document.getElementById(id).classList.remove('hidden'); }
+function hide(id) { document.getElementById(id).classList.add('hidden'); }
+
+async function copySeed(seed, btn) {
+  await navigator.clipboard.writeText(seed);
+  btn.textContent = t('copied');
+  btn.classList.add('copied');
+  setTimeout(() => { btn.textContent = t('copy'); btn.classList.remove('copied'); }, 1500);
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────────
+renderVersions();
+renderBiomes();
+applyLang();
+</script>
+</body>
+</html>

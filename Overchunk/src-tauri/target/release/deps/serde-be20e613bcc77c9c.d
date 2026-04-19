@@ -1,0 +1,14 @@
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\src-tauri\target\release\deps\serde-be20e613bcc77c9c.d: C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\myste\OneDrive\Рабочий\ стол\Overchunk\src-tauri\target\release\build\serde-5b7f04d5ca48598c\out/private.rs
+
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\src-tauri\target\release\deps\libserde-be20e613bcc77c9c.rlib: C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\myste\OneDrive\Рабочий\ стол\Overchunk\src-tauri\target\release\build\serde-5b7f04d5ca48598c\out/private.rs
+
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\src-tauri\target\release\deps\libserde-be20e613bcc77c9c.rmeta: C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\myste\OneDrive\Рабочий\ стол\Overchunk\src-tauri\target\release\build\serde-5b7f04d5ca48598c\out/private.rs
+
+C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\myste\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+C:\Users\myste\OneDrive\Рабочий\ стол\Overchunk\src-tauri\target\release\build\serde-5b7f04d5ca48598c\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\myste\\OneDrive\\Рабочий стол\\Overchunk\\src-tauri\\target\\release\\build\\serde-5b7f04d5ca48598c\\out

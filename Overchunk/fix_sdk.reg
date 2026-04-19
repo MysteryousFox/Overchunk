@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows Kits\Installed Roots]
+"10.0.26100.0"="C:\\Program Files (x86)\\Windows Kits\\10\\"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows Kits\Installed Roots]
+"10.0.26100.0"="C:\\Program Files (x86)\\Windows Kits\\10\\"

@@ -1,0 +1,17 @@
+{
+  "name": "overchunk",
+  "version": "0.1.0",
+  "description": "Minecraft seed finder by biome at spawn",
+  "main": "server.js",
+  "scripts": {
+    "build": "node-gyp rebuild",
+    "clean": "node-gyp clean"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-addon-api": "^7.1.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^10.1.0"
+  }
+}

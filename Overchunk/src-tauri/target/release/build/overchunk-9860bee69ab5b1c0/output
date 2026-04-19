@@ -1,0 +1,590 @@
+cargo:rerun-if-env-changed=TAURI_CONFIG
+cargo:rustc-check-cfg=cfg(desktop)
+cargo:rustc-cfg=desktop
+cargo:rustc-check-cfg=cfg(mobile)
+cargo:rerun-if-changed=C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\tauri.conf.json
+cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_APP_NAME=app
+cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_PREFIX=com_overchunk
+cargo:rustc-check-cfg=cfg(dev)
+cargo:PERMISSION_FILES_PATH=C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\overchunk-9860bee69ab5b1c0\out\app-manifest\__app__-permission-files
+cargo:rerun-if-changed=capabilities
+cargo:rerun-if-env-changed=REMOVE_UNUSED_COMMANDS
+cargo:rustc-env=TAURI_ENV_TARGET_TRIPLE=x86_64-pc-windows-msvc
+package.metadata does not exist
+Microsoft (R) Windows (R) Resource Compiler Version 10.0.10011.16384
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+cargo:rustc-link-arg-bins=C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\overchunk-9860bee69ab5b1c0\out\resource.lib
+cargo:rustc-link-search=native=C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\overchunk-9860bee69ab5b1c0\out
+cargo:rustc-link-arg=/NODEFAULTLIB:libvcruntimed.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:vcruntime.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:vcruntimed.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libcmtd.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:msvcrt.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:msvcrtd.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libucrt.lib
+cargo:rustc-link-arg=/NODEFAULTLIB:libucrtd.lib
+cargo:rustc-link-arg=/DEFAULTLIB:libcmt.lib
+cargo:rustc-link-arg=/DEFAULTLIB:libvcruntime.lib
+cargo:rustc-link-arg=/DEFAULTLIB:ucrt.lib
+cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+CC_FORCE_DISABLE = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+biomes.c
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+layers.c
+../cubiomes/layers.c(72): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(72): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(93): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(93): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(128): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(129): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(197): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(197): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(232): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(233): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(276): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(276): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(319): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(319): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(369): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(369): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(392): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(392): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(423): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(423): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(430): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(430): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(514): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(514): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(519): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(519): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(540): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(540): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(561): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(561): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(581): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(581): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(595): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(595): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(613): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(613): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(627): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(627): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(649): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(649): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(688): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(688): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(737): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(737): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(761): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(761): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(779): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(779): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(800): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(800): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(890): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(890): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(908): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(908): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(958): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(958): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(989): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(989): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1024): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1024): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1042): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1043): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1044): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1101): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1101): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1106): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1106): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1137): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1137): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1263): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1263): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1320): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1320): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1345): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1345): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1384): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1384): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1431): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1431): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1495): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1499): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1553): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1553): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1666): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1667): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1668): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1669): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1944): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/layers.c(1944): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1846) : warning C4701: использована потенциально неинициализированная локальная переменная "z000"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1845) : warning C4701: использована потенциально неинициализированная локальная переменная "y000"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1844) : warning C4701: использована потенциально неинициализированная локальная переменная "x000"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1851) : warning C4701: использована потенциально неинициализированная локальная переменная "z001"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1850) : warning C4701: использована потенциально неинициализированная локальная переменная "y001"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1849) : warning C4701: использована потенциально неинициализированная локальная переменная "x001"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1868) : warning C4701: использована потенциально неинициализированная локальная переменная "z100"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1867) : warning C4701: использована потенциально неинициализированная локальная переменная "y100"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1866) : warning C4701: использована потенциально неинициализированная локальная переменная "x100"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1873) : warning C4701: использована потенциально неинициализированная локальная переменная "z101"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1872) : warning C4701: использована потенциально неинициализированная локальная переменная "y101"
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\layers.c(1871) : warning C4701: использована потенциально неинициализированная локальная переменная "x101"
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+generator.c
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(28): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(31): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(35): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(36): warning C4201: нестандартное расширение: структура (объединение) без имени
+../cubiomes/generator.c(274): warning C4244: =: преобразование "int" в "int8_t", возможна потеря данных
+../cubiomes/generator.c(634): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/generator.c(634): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/generator.c(637): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/generator.c(654): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/generator.c(762): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/generator.c(651): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/generator.c(652): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/generator.c(661): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(661): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(661): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(661): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(661): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(662): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(662): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(662): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(662): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(662): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(663): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(663): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(663): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(663): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(664): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(664): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(664): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(664): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(664): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(665): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(665): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(665): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(665): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(665): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/generator.c(693): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/generator.c(719): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/generator.c(719): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+noise.c
+../cubiomes/noise.c(62): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(74): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(92): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(104): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(126): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(138): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(139): warning C4244: =: преобразование "int" в "uint8_t", возможна потеря данных
+../cubiomes/noise.c(300): warning C4244: функция: преобразование "int" в "uint8_t", возможна потеря данных
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\noise.c(45) : warning C4702: недостижимый код
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+biomenoise.c
+../cubiomes/biomenoise.c(180): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/biomenoise.c(182): warning C4305: инициализация: усечение из "double" в "const float"
+../cubiomes/biomenoise.c(186): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(187): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(294): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(294): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(294): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(272): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(288): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(289): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(290): warning C4244: инициализация: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(408): warning C4706: назначение, используемое в качестве условия
+../cubiomes/biomenoise.c(408): note: если назначение предназначено, его можно заключить в круглые скобки "(e1 = e2)", чтобы отключить это предупреждение
+../cubiomes/biomenoise.c(445): warning C4244: функция: преобразование "int64_t" в "double", возможна потеря данных
+../cubiomes/biomenoise.c(445): warning C4244: функция: преобразование "int64_t" в "double", возможна потеря данных
+../cubiomes/biomenoise.c(481): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(481): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(481): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(498): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(498): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(541): warning C4244: функция: преобразование "int64_t" в "double", возможна потеря данных
+../cubiomes/biomenoise.c(541): warning C4244: функция: преобразование "int64_t" в "double", возможна потеря данных
+../cubiomes/biomenoise.c(730): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(815): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(815): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(796): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1009): warning C4244: функция: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1010): warning C4244: функция: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1040): warning C4244: функция: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1041): warning C4244: функция: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1108): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1160): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1161): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1162): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1172): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1175): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1176): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1208): warning C4244: return: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(1215): warning C4244: return: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/biomenoise.c(1425): warning C4244: +=: преобразование "uint32_t" в "uint16_t", возможна потеря данных
+../cubiomes/biomenoise.c(1480): warning C4245: функция: преобразование "int" в "uint64_t", несоответствие типов со знаком и без
+../cubiomes/biomenoise.c(1515): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1516): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1517): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1524): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+../cubiomes/biomenoise.c(1941): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+util.c
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(28): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(31): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(35): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(36): warning C4201: нестандартное расширение: структура (объединение) без имени
+../cubiomes/util.c(24): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+../cubiomes/util.c(37): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+quadbase.c
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(28): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(31): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(35): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\generator.h(36): warning C4201: нестандартное расширение: структура (объединение) без имени
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\quadbase.h(406): warning C4244: функция: преобразование "int" в "float", возможна потеря данных
+../cubiomes/quadbase.c(166): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(167): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(168): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(169): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(259): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+../cubiomes/quadbase.c(425): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+../cubiomes/quadbase.c(427): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+../cubiomes/quadbase.c(588): warning C4267: +=: преобразование из "size_t" в "int"; возможна потеря данных
+../cubiomes/quadbase.c(480): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+../cubiomes/quadbase.c(631): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(631): warning C4244: функция: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(637): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+../cubiomes/quadbase.c(638): warning C4244: =: преобразование "int64_t" в "int", возможна потеря данных
+C:\Users\myste\OneDrive\Рабочий стол\Overchunk\cubiomes\quadbase.h(300) : warning C4702: недостижимый код
+cargo:rerun-if-env-changed=AR_x86_64-pc-windows-msvc
+AR_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=AR_x86_64_pc_windows_msvc
+AR_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_AR
+HOST_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=HOST_ARFLAGS
+HOST_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64_pc_windows_msvc
+ARFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64-pc-windows-msvc
+ARFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\deps;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\Users\myste\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\myste\AppData\Local\Programs\Python\Python314\;C:\Users\myste\AppData\Local\Programs\Python\Launcher\;C:\Users\myste\.cargo\bin;C:\Users\myste\AppData\Local\Microsoft\WindowsApps;C:\Users\myste\AppData\Roaming\npm;C:\Users\myste\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\myste\AppData\Local\Python\bin;C:\Users\myste\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\vswhom-sys-f4dbcc90f0701358\out)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = Some(;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.19041.0\winrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\shared;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\um;C:\Program Files (x86)\Windows Kits\10\\Include\10.0.22621.0\winrt;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\cppwinrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\shared;;)
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rustc-link-lib=static=cubiomes
+cargo:rustc-link-search=native=C:\Users\myste\OneDrive\╨а╨░╨▒╨╛╤З╨╕╨╣ ╤Б╤В╨╛╨╗\Overchunk\src-tauri\target\release\build\overchunk-9860bee69ab5b1c0\out
+cargo:rerun-if-changed=../cubiomes
